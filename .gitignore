@@ -1,0 +1,21 @@
+# System files
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Model weights
+*.pth
+
+# Video files (Input/Output)
+*.mp4
+*.avi
+*.mov
+
+# Output directories
+segmented_outputs/
